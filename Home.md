@@ -1,14 +1,14 @@
 Welcome to the Raytracing wiki!
 
-This Wiki is intended to specify guidelines for contributors.
+In this Wiki, there is a collection of useful materials for tutorials on the technologies used in this project.
 
-Development is to by contributors through pull requests on the master branch.
+### WebGL
 
-In order to do that, development code must be done in a feature branch, and then a pull request to master is to be made so the code can be reviewed.
-
-This tutorial explains briefly how this process is done: https://about.gitlab.com/2017/03/17/demo-mastering-code-review-with-gitlab/
+This series of videos provide a nice introduction to WebGL programming:
+- [WebGL Tutorial 01 - Setup and Triangle](https://www.youtube.com/watch?v=kB0ZVUrI4Aw)
+- [WebGL Tutorial 02 - Rotating 3D Cube](https://www.youtube.com/watch?v=3yLL9ADo-ko)
 
 ### Ray tracing
 
-
-The following link has a nice tutorial about ray tracing: https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-ray-tracing/how-does-it-work
+This link contains a friendly tutorial on Computer Graphics and Ray tracing:
+- [Introduction to Ray Tracing: a Simple Method for Creating 3D Images](https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-ray-tracing/how-does-it-work)
