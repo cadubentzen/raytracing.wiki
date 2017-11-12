@@ -12,3 +12,5 @@ This series of videos provide a nice introduction to WebGL programming:
 
 This link contains a friendly tutorial on Computer Graphics and Ray tracing:
 - [Introduction to Ray Tracing: a Simple Method for Creating 3D Images](https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-ray-tracing/how-does-it-work)
+
+For a long video explaining the theory behind Ray tracing, check out this [video](https://www.youtube.com/watch?v=Ahp6LDQnK4Y)
