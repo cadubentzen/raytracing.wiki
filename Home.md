@@ -8,7 +8,7 @@ This series of videos provide a nice introduction to WebGL programming:
 - [WebGL Tutorial 01 - Setup and Triangle](https://www.youtube.com/watch?v=kB0ZVUrI4Aw)
 - [WebGL Tutorial 02 - Rotating 3D Cube](https://www.youtube.com/watch?v=3yLL9ADo-ko)
 
-For a Cheat Sheet on WebGL, [check this out](https://www.khronos.org/files/webgl/webgl-reference-card-1_0.pdf).
+For a WebGL cheat sheet, [check this out](https://www.khronos.org/files/webgl/webgl-reference-card-1_0.pdf).
 
 ### Ray tracing
 
