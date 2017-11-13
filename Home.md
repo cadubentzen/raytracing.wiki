@@ -16,3 +16,5 @@ This link contains a friendly tutorial on Computer Graphics and Ray tracing:
 - [Introduction to Ray Tracing: a Simple Method for Creating 3D Images](https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-ray-tracing/how-does-it-work)
 
 For a long video explaining the theory behind Ray tracing, check out this [video](https://www.youtube.com/watch?v=Ahp6LDQnK4Y)
+
+There is also a very simplified implementation video: [Basic raytracer in 30min C++](https://www.youtube.com/watch?v=ARn_yhgk7aE)
